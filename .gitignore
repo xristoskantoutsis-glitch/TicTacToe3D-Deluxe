@@ -1,0 +1,23 @@
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Maven
+target/
+
+# Java
+*.class
+*.log
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Packaged executable
+*.exe
+
+# Environment variables
+.env
+.env.local
