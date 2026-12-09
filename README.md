@@ -1,5 +1,5 @@
 # TIC TAC TOE 3D DELUXE — v2.0
-
+[![Download Windows x64](https://img.shields.io/badge/DOWNLOAD-WINDOWS%20X64-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/xristoskantoutsis-glitch/TicTacToe3D-Deluxe/releases/download/v2.0/TicTacToe3D.sfx.exe)
 ## Project Overview
 
 Tic Tac Toe 3D Deluxe is an enhanced desktop implementation of the classic 3×3 Tic Tac Toe game, developed in Java 21 using JavaFX.
